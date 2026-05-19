@@ -1,0 +1,54 @@
+name: sgla
+channels:
+  - pytorch
+  - nvidia
+  - defaults
+
+dependencies:
+  - python=3.8
+  - pip
+  - numpy
+  - scipy
+  - pandas=1.3.5
+  - matplotlib=3.5.3
+  - scikit-learn=1.0.2
+  - scikit-image=0.19.3
+  - opencv
+  - ffmpeg
+  - cython
+  - ninja
+  - opencv
+
+  # 🔥 PyTorch (phù hợp RTX 3050)
+  - pytorch
+  - torchvision
+  - torchaudio
+  - pytorch-cuda=11.8
+
+  - pip:
+    - pillow==9.5.0
+    - albumentations==1.3.1
+    - easydict==1.10
+    - einops==0.6.1
+    - gdown==4.7.1
+    - imageio==2.28.1
+    - joblib==1.3.2
+    - lmdb==1.4.1
+    - lvis==0.5.3
+    # - opencv-python==4.7.0.72
+    # - opencv-python-headless==4.9.0.80
+    - pycocotools-windows
+    - pywavelets==1.3.0
+    - pyyaml==6.0
+    - regex==2023.12.25
+    - requests==2.30.0
+    - tqdm==4.65.0
+    - timm==0.9.7
+    - transformers==4.30.2
+    - visdom==0.2.4
+    - wandb==0.16.1
+    - thop==0.1.1-2209072238
+
+    # ⚠️ dễ lỗi -> giữ nhưng nếu fail thì bỏ
+    # - spatial-correlation-sampler==0.4.0
+    - cvxopt==1.3.2
